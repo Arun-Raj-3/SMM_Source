@@ -2,6 +2,17 @@
 
 Newest first. Written at the end of every session so the next one can resume.
 
+## 22-Dec-2026 (night) – coordinator / Mode A
+- **Done:** P1-01 committed and pushed (f1c63ff). Q-08 accepted; founder installed vitest, jsdom, @testing-library/
+  {react,dom,jest-dom} in apps/web. P1-03 (Redux store, RTK Query baseApi over Axios, error mapping) built, tested
+  (32 tests + coordinator browser check), reviewed (4 findings fixed, re-review clean) and closed. code-reviewer agent
+  got a no-delete rule (it had deleted two `*.tsbuildinfo` caches; rebuilt).
+- **Decisions:** `decisions.md` rows for Q-08, P1-03 criteria, review fixes, agent rule, Close P1-03.
+- **Pending:** founder commits P1-03; open questions Q-02 … Q-07, Q-09 … Q-19; `docs/legal/` review; LinkedIn Page.
+- **Resume here:** confirm the P1-03 commit. Next: P1-04 (MSW – needs approved criteria + `msw` install), P1-05 (CI –
+  needs approved criteria), P1-02 (Q-12 + mock-up), P1-06 (Q-07).
+- **Left in a temporary state:** dev server stopped; Chrome test tab left open on localhost:5173.
+
 ## 22-Dec-2026 (evening) – coordinator / Mode A
 - **Done:** P1-01 monorepo built (feature-developer), founder ran `npm install`, tested (quality-tester + coordinator
   browser check in Chrome "Browser 1"), reviewed (3 should-fix → fixed → re-review passed) and closed. Board, plan,

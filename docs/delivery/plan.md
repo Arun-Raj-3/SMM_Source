@@ -49,6 +49,15 @@ Proposals for other tasks are in `plan-verification.md` §2.3; they are copied h
 - `CLAUDE.md` and `stack.md` paths are updated in the same task; Decisions Log path mentions (D10, D13, D29) are
   listed for the founder to edit.
 
+### P1-03 – Redux store and RTK Query (approved 22-Dec-2026)
+1. `apps/web/src/app/store.ts` with typed hooks; `<Provider>` wraps the app in `main.tsx`.
+2. One `baseApi` uses the existing Axios client (`apps/web/src/shared/api/client.ts`) as its base query.
+3. An Axios error carrying the standard error body becomes `{ code, message, details?, requestId }`. A network error
+   becomes `code: "NETWORK_ERROR"` with a readable message.
+4. Unit tests (Vitest) cover both error paths; `npm run test -w apps/web` runs them.
+5. No page behaviour changes (re-checked in the browser).
+- Before starting: the founder installs the web test tools (command given in chat; decision "Q-08 test tooling").
+
 ## Deferred (postponed by the founder – don't build)
 - Everything in Decisions Log D8 (NOVA autonomy, influencer, localization, community hub, video editor, Salesforce,
   multi-touch variants, native mobile app) and all Phase 6 items until after product-market fit.
@@ -59,6 +68,7 @@ Proposals for other tasks are in `plan-verification.md` §2.3; they are copied h
 - [ ] Phase 0 gate approved
 - [x] Add Phase 1 rows (P1-01 … P1-06) to the board
 - [x] P1-01 – built · tested · reviewed · closed (22-Dec-2026)
+- [x] P1-03 – built · tested · reviewed · closed (22-Dec-2026)
 - [ ] P0-09 – drafts reviewed by the founder
 
 ## Progress log
@@ -67,3 +77,4 @@ Proposals for other tasks are in `plan-verification.md` §2.3; they are copied h
 | 22-Dec-2026 | brd-to-app adapted to the SMM stack; `docs/delivery/` created from the existing plan; `CLAUDE.md` added (P0-10) |
 | 22-Dec-2026 | Plan verified by brd-analyst (`plan-verification.md`); founder approved Q-01, P1-01 criteria and P0-09 drafting |
 | 22-Dec-2026 | P1-01 monorepo built, tested (commands + browser check), reviewed (3 should-fix fixed, re-review passed) and closed |
+| 22-Dec-2026 | Web test tools installed (Q-08); P1-03 store + RTK Query built, tested (32 tests + browser check), reviewed (2 should-fix + 2 nice-to-have fixed; TIMEOUT and REQUEST_CANCELLED added) and closed |

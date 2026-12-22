@@ -13,6 +13,12 @@ Product decisions live in `Plan/02_Execution/SMM_Decisions_Log.md`; this file re
 | 22-Dec-2026 | P1-01 acceptance criteria | Approved as proposed in `plan-verification.md` §2.3 (copied into `plan.md`) | coordinator session ("yes for all 4") |
 | 22-Dec-2026 | Commit before P1-01 | The founder commits the current working tree before P1-01 starts | coordinator session ("yes for all 4") |
 | 22-Dec-2026 | P0-09 drafts | Claude drafts the Privacy Policy and Terms of Service for the founder's review | coordinator session ("yes for all 4") |
+| 22-Dec-2026 | Q-08 test tooling (option A) | Accept Q-08: web tests with Vitest + Testing Library + jsdom installed now by the founder; API/worker Jest + Supertest with P1-06; Playwright from Phase 2; no Docker images in CI | coordinator session ("A") |
+| 22-Dec-2026 | P1-03 acceptance criteria | Approved as proposed in `plan-verification.md` §2.3, paths under `apps/web`, unit tests with Vitest (copied into `plan.md`) | coordinator session ("A") |
+| 22-Dec-2026 | Close P1-03 | P1-03 closed after a clean re-review | coordinator session ("yes") |
+| 22-Dec-2026 | P1-03 review fixes | Fix both should-fix findings and both nice-to-haves; approve new error codes `TIMEOUT` and `REQUEST_CANCELLED` (extends P1-03 criterion 3) | coordinator session ("fix all") |
+| 22-Dec-2026 | code-reviewer agent rule | Add to the code-reviewer agent: never delete files, including caches or build output – report instead (after it deleted two `*.tsbuildinfo` cache files during the P1-03 review; they were rebuilt) | coordinator session ("yes to the agent rule") |
+| 22-Dec-2026 | P1-03 test results and review | Test and browser-check results accepted; start the code review, including the cancelled/timeout → NETWORK_ERROR observation | coordinator session ("start review") |
 | 22-Dec-2026 | Close P1-01 | P1-01 closed after re-review; exception: no automated tests until P1-05 (test runner, Q-08) | coordinator session ("Yes") |
 | 22-Dec-2026 | P1-01 review fixes | Fix the 3 should-fix findings plus the two wording nice-to-haves (api-types comment, README task ids); keep shared-types type-only as a note for P1-06 | coordinator session ("Fix as you recommend") |
 | 22-Dec-2026 | P1-01 test results and review | Test and browser-check results accepted; start the code review. GIF not downloaded (no clear OK for a download) – screenshot + results table are the evidence | coordinator session ("Ok") |
