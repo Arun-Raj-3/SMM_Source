@@ -81,3 +81,15 @@ export default defineConfig([
 - `packages/shared-types` - types shared by all apps (for example `ApiErrorResponse`)
 
 Run `npm install` once at the repo root; it links the workspaces.
+
+## Checks
+
+Run these at the repo root. GitHub Actions runs the same commands on every push to `main` and every pull request.
+
+- `npm run lint` - ESLint (web app)
+- `npm run typecheck` - TypeScript check for the web app, API, worker and shared types
+- `npm run test` - unit tests (Vitest, web app)
+- `npm run build` - builds the web app (extra flags go to Vite)
+- `npm run build:all` - builds all four packages (what CI runs)
+
+For a clean install like the one in CI, use `npm ci` (it deletes `node_modules` first).

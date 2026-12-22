@@ -58,6 +58,17 @@ Proposals for other tasks are in `plan-verification.md` §2.3; they are copied h
 5. No page behaviour changes (re-checked in the browser).
 - Before starting: the founder installs the web test tools (command given in chat; decision "Q-08 test tooling").
 
+### P1-05 – CI pipeline (approved 22-Dec-2026)
+1. `.github/workflows/ci.yml` runs on every push to `main` and every pull request: clean install (`npm ci`), then lint,
+   type check, tests and build for all four packages.
+2. Any failing step fails the run.
+3. Node 24 in CI (same as the founder's laptop). Root `npm run test` and `npm run typecheck` scripts exist, so the same
+   checks run locally with one command each.
+4. No Docker images (Q-08).
+5. README has a short "Checks" section.
+6. Proof: after the founder pushes, the GitHub Actions run is green (checked by the coordinator in Chrome).
+- Branch protection (Q-02) is not part of this task.
+
 ## Deferred (postponed by the founder – don't build)
 - Everything in Decisions Log D8 (NOVA autonomy, influencer, localization, community hub, video editor, Salesforce,
   multi-touch variants, native mobile app) and all Phase 6 items until after product-market fit.
@@ -69,6 +80,7 @@ Proposals for other tasks are in `plan-verification.md` §2.3; they are copied h
 - [x] Add Phase 1 rows (P1-01 … P1-06) to the board
 - [x] P1-01 – built · tested · reviewed · closed (22-Dec-2026)
 - [x] P1-03 – built · tested · reviewed · closed (22-Dec-2026)
+- [x] P1-05 – built (22-Dec-2026); waiting for the founder to push and the coordinator to check the green run
 - [ ] P0-09 – drafts reviewed by the founder
 
 ## Progress log

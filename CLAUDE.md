@@ -35,7 +35,7 @@ led to leads and revenue. Built by a solo founder with AI assistants.
 
 ## Current code
 - npm workspaces monorepo (P1-01): `apps/web` (Vite app: `src/app`, `src/features/*`, `src/shared/*`) – placeholder pages only; `apps/api` and `apps/worker` are build-only placeholders (NestJS in P1-06, BullMQ in P2-08); `packages/shared-types` holds the shared API types.
-- Commands (run at the repo root, they delegate to `apps/web`): `npm run dev`, `npm run build`, `npm run lint`. Per workspace: `npm run build -w apps/api`, `-w apps/worker`, `-w packages/shared-types`.
+- Commands (run at the repo root, they delegate to `apps/web`): `npm run dev`, `npm run build`, `npm run lint`. Also `npm run typecheck`, `npm run test`, and `npm run build:all` (builds all four packages, used by CI). Per workspace: `npm run build -w apps/api`, `-w apps/worker`, `-w packages/shared-types`.
 
 ## Rules (the founder's guardrails)
 - Stop for approval before each step; record approvals in `docs/delivery/decisions.md`.
