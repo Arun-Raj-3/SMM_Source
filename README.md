@@ -93,3 +93,14 @@ Run these at the repo root. GitHub Actions runs the same commands on every push 
 - `npm run build:all` - builds all four packages (what CI runs)
 
 For a clean install like the one in CI, use `npm ci` (it deletes `node_modules` first).
+
+## Mock API (sample data)
+
+To work on the web app without a backend, run it on a mock API that returns made-up sample data:
+
+1. Set `VITE_USE_MOCKS=true` for the dev server only. For example, in `apps/web/.env.local` (never committed; see `apps/web/.env.example`), or in the shell: `VITE_USE_MOCKS=true npm run dev`.
+2. A small "Sample data" label appears in the bottom-right corner while mocks are on.
+
+Mocks work only with `npm run dev`; production builds ignore the setting and never contain the mock code. The handlers live in `apps/web/src/mocks/` and are reused by the unit tests.
+
+To try slow or failing responses, add `?simulate=delay`, `?simulate=timeout` or `?simulate=error` to a mocked request, or use the id `simulate-delay`, `simulate-timeout` or `simulate-error` on a detail request (for example `/content/drafts/simulate-error`).

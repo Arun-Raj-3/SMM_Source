@@ -58,6 +58,17 @@ Proposals for other tasks are in `plan-verification.md` §2.3; they are copied h
 5. No page behaviour changes (re-checked in the browser).
 - Before starting: the founder installs the web test tools (command given in chat; decision "Q-08 test tooling").
 
+### P1-04 – Mock API with MSW (approved 22-Dec-2026)
+1. MSW starts only in development, when `VITE_USE_MOCKS=true`. Production builds never include it.
+2. Handlers for the list and detail endpoints the Phase 2 pages will call (drafts, approvals, publish job), using
+   neutral sample data, in the response shapes from Q-17 (`{ data }`, `{ data, page }`; errors in the standard shape).
+3. With mocks on and no backend running, every page loads without console errors.
+4. The same handlers are reused in Vitest.
+5. When mocks are on, the app shows a small, visible "Sample data" label (made-up data never looks real).
+6. Slow and failing responses can be simulated (e.g. a delay, a timeout, a 500 in the standard error shape) to exercise
+   the error mapping from P1-03.
+- Before starting: the founder runs `npm install -D -w apps/web msw` and `npx msw init apps/web/public --save`.
+
 ### P1-05 – CI pipeline (approved 22-Dec-2026)
 1. `.github/workflows/ci.yml` runs on every push to `main` and every pull request: clean install (`npm ci`), then lint
    (web app), type check, tests and build for all four packages. *(Reworded 22-Dec-2026 after review: lint for api,
@@ -81,6 +92,7 @@ Proposals for other tasks are in `plan-verification.md` §2.3; they are copied h
 - [x] Add Phase 1 rows (P1-01 … P1-06) to the board
 - [x] P1-01 – built · tested · reviewed · closed (22-Dec-2026)
 - [x] P1-03 – built · tested · reviewed · closed (22-Dec-2026)
+- [x] P1-04 – built · tested · reviewed · closed (22-Dec-2026)
 - [x] P1-05 – built · tested (2 green GitHub runs) · reviewed · closed (22-Dec-2026)
 - [ ] P0-09 – drafts reviewed by the founder
 
@@ -92,3 +104,4 @@ Proposals for other tasks are in `plan-verification.md` §2.3; they are copied h
 | 22-Dec-2026 | P1-01 monorepo built, tested (commands + browser check), reviewed (3 should-fix fixed, re-review passed) and closed |
 | 22-Dec-2026 | Web test tools installed (Q-08); P1-03 store + RTK Query built, tested (32 tests + browser check), reviewed (2 should-fix + 2 nice-to-have fixed; TIMEOUT and REQUEST_CANCELLED added) and closed |
 | 22-Dec-2026 | P1-05 CI built, tested (regression in root build caught and fixed; GitHub runs #1 and #2 green), reviewed (non-web lint moved to P1-06; 2 nice-to-have fixed) and closed |
+| 22-Dec-2026 | Q-17 and approval read endpoints approved; msw installed; P1-04 mock API built, tested (71 tests + browser check with mocks on/off), reviewed (3 should-fix + 3 nice-to-have fixed) and closed |

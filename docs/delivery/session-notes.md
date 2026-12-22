@@ -2,6 +2,17 @@
 
 Newest first. Written at the end of every session so the next one can resume.
 
+## 22-Dec-2026 (late night, 2) – coordinator / Mode A
+- **Done:** P1-05 closing records committed (7519511, CI run #3). Q-17 and the approval read endpoints approved;
+  founder installed msw 3.0.13. P1-04 mock API built (msw init setting moved from root to apps/web), tested (71
+  tests; coordinator browser check with mocks on and off), reviewed (6 findings fixed), re-review clean, closed. A
+  leftover Vite process of the coordinator (port 5174) was found and stopped; the test service worker was unregistered.
+- **Pending:** founder commits P1-04 (incl. mockServiceWorker.js, .env.example); open questions Q-02 … Q-07,
+  Q-09 … Q-16, Q-18, Q-19; `docs/legal/` review; LinkedIn Page.
+- **Resume here:** Phase 1: P1-01, P1-03, P1-04, P1-05 done. Remaining: P1-02 (needs Q-12 + criteria + mock-up),
+  P1-06 (needs Q-07 + criteria; also non-web lint in CI). Then the Phase 1 gate (Implementation Phases §3).
+- **Left in a temporary state:** nothing running; Chrome test tab on localhost:5173 (server stopped).
+
 ## 22-Dec-2026 (late night) – coordinator / Mode A
 - **Done:** P1-03 committed (d12bddf). P1-05 CI built; testing caught a root-build regression (fixed); pushed as
   c74218f (run #1 green); review: 1 should-fix (lint web-only → moved to P1-06 by the founder, coordinator corrected
