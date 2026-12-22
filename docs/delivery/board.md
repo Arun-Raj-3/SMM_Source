@@ -23,7 +23,7 @@ Plan: existing plan (see `plan.md`) · Mode: A (one session) · Last updated: 22
 
 | Id | Phase | Task | Owner | State | Next step | Updated |
 |---|---|---|---|---|---|---|
-| P1-01 | 1 | Monorepo: move app to `apps/web`; add `apps/api`, `apps/worker`, `packages/shared-types` | feature-developer | Blocked (user) | Founder commits the current working tree, then build starts | 22-Dec-2026 |
+| P1-01 | 1 | Monorepo: move app to `apps/web`; add `apps/api`, `apps/worker`, `packages/shared-types` | coordinator | Done | Closed 22-Dec-2026; founder commits. Note for P1-06: keep shared-types type-only (review #5) | 22-Dec-2026 |
 | P1-02 | 1 | Tailwind + shadcn/ui; rebuild `AppShell` | feature-developer | Not started | Needs Q-12, approved acceptance criteria and a mock-up | 22-Dec-2026 |
 | P1-03 | 1 | Redux store + RTK Query base API on the Axios client | feature-developer | Not started | Needs approved acceptance criteria | 22-Dec-2026 |
 | P1-04 | 1 | MSW mock API | feature-developer | Not started | After P1-03; needs approved acceptance criteria | 22-Dec-2026 |

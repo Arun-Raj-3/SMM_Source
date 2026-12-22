@@ -58,7 +58,7 @@ Proposals for other tasks are in `plan-verification.md` §2.3; they are copied h
 - [ ] Phase 0 founder tasks (see board)
 - [ ] Phase 0 gate approved
 - [x] Add Phase 1 rows (P1-01 … P1-06) to the board
-- [ ] P1-01 – built · tested · reviewed · closed
+- [x] P1-01 – built · tested · reviewed · closed (22-Dec-2026)
 - [ ] P0-09 – drafts reviewed by the founder
 
 ## Progress log
@@ -66,3 +66,4 @@ Proposals for other tasks are in `plan-verification.md` §2.3; they are copied h
 |---|---|
 | 22-Dec-2026 | brd-to-app adapted to the SMM stack; `docs/delivery/` created from the existing plan; `CLAUDE.md` added (P0-10) |
 | 22-Dec-2026 | Plan verified by brd-analyst (`plan-verification.md`); founder approved Q-01, P1-01 criteria and P0-09 drafting |
+| 22-Dec-2026 | P1-01 monorepo built, tested (commands + browser check), reviewed (3 should-fix fixed, re-review passed) and closed |

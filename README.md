@@ -72,3 +72,12 @@ export default defineConfig([
   },
 ])
 ```
+
+## Project layout
+
+- `apps/web` - the React + Vite app (run `npm run dev` at the repo root)
+- `apps/api` - API placeholder (NestJS, coming)
+- `apps/worker` - worker placeholder (BullMQ, coming)
+- `packages/shared-types` - types shared by all apps (for example `ApiErrorResponse`)
+
+Run `npm install` once at the repo root; it links the workspaces.

@@ -2,6 +2,21 @@
 
 Newest first. Written at the end of every session so the next one can resume.
 
+## 22-Dec-2026 (evening) – coordinator / Mode A
+- **Done:** P1-01 monorepo built (feature-developer), founder ran `npm install`, tested (quality-tester + coordinator
+  browser check in Chrome "Browser 1"), reviewed (3 should-fix → fixed → re-review passed) and closed. Board, plan,
+  checklist and progress log ticked.
+- **Decisions:** `decisions.md` rows "P1-01 test results and review", "P1-01 review fixes", "Close P1-01".
+- **Pending:** founder commits P1-01 (commit command given in chat); founder reviews `docs/legal/`; LinkedIn Company
+  Page; open questions Q-02 … Q-19.
+- **Resume here:** confirm the P1-01 commit in `git log`. Next tasks: P1-03 (needs approved acceptance criteria from
+  `plan-verification.md` §2.3), then P1-02 (Q-12 + mock-up), P1-05 (Q-08), P1-06 (Q-07).
+- **Notes for later:** keep `@smm/shared-types` type-only until P1-06 decides on a build (review #5); root scripts now
+  forward extra flags (`npm run dev -- --port 3000`).
+- **Left in a temporary state:** Chrome test tab on `localhost:5173` left open (server stopped, so it won't reload);
+  23 recorded GIF frames not exported (no download). Dev server stopped. Old root `dist/` still there (git-ignored) for
+  the founder to delete.
+
 ## 22-Dec-2026 (later) – coordinator / Mode A
 - **Done:** brd-analyst verified the existing plan (`plan-verification.md`: 26 conflicts, 40 tasks checked, 25 gaps,
   Q-03…Q-19 added). Baseline `npm run build` and `npm run lint` pass. Founder approved Q-01 (P1-01…P1-06 in

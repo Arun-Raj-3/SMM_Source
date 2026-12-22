@@ -8,4 +8,3 @@ export type ApiErrorResponse = {
 export type ApiSuccessResponse<T> = {
   data: T;
 };
-

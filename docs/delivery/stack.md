@@ -4,7 +4,7 @@ Approved: 22-Dec-2026 (recorded in `decisions.md`) · See `references/stack-prof
 
 | Area | Reference to use | Notes |
 |---|---|---|
-| Frontend | `frontend-react-shadcn-redux.md` | Keep the existing `src/features/*`, `src/shared/*` layout |
+| Frontend | `frontend-react-shadcn-redux.md` | Keep the existing `apps/web/src/features/*`, `apps/web/src/shared/*` layout |
 | Backend | `backend-nestjs-prisma.md` | API + separate worker app (BullMQ) |
 
 ## Project documents that win over the references
@@ -25,7 +25,7 @@ Approved: 22-Dec-2026 (recorded in `decisions.md`) · See `references/stack-prof
 | Tenant / roles | Workspace · Admin, Editor, Approver (+ Viewer in Phase 3) |
 
 ## Checks before handover (exact commands for this project)
-- Frontend (today, single app at the repo root): `npm run build` (runs `tsc -b`), `npm run lint`; `npx vitest run`
-  once Vitest is installed. After P1-01 the same checks run per workspace (`npm run build -w apps/web` etc.).
+- Frontend: `npm run build` (runs `tsc -b` in `apps/web`), `npm run lint`; `npx vitest run`
+  once Vitest is installed. Per workspace: `npm run build -w apps/web` etc. Also `npm run build -w apps/api`, `-w apps/worker`, `-w packages/shared-types` (type check).
 - Backend (from P1-06): `npm run build -w apps/api`, `npm run lint -w apps/api`, `npm run test -w apps/api`.
 - End-to-end (from Phase 2): `npx playwright test` against the locally running app.

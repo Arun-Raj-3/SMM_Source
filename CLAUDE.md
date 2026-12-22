@@ -29,14 +29,13 @@ led to leads and revenue. Built by a solo founder with AI assistants.
 - Tenant = **Workspace**. Roles: `Admin`, `Editor`, `Approver` (`Viewer` from Phase 3).
 - Content status: `Draft → InApproval → Approved/Rejected → Scheduled → Publishing → Published/Failed`.
 - API prefix `/api/v1`; health `/healthz`, readiness `/readyz`.
-- Error body: `{ code, message, details?, requestId }` (`src/shared/types/api-types.ts`).
+- Error body: `{ code, message, details?, requestId }` (`packages/shared-types/src/api-types.ts`; `apps/web/src/shared/types/api-types.ts` re-exports it).
 - Task ids `P<phase>-<nn>`; old `SMM-xxx` / `Fxx` ids are references only.
 - No device fingerprinting, no scraping; social/CRM tokens encrypted at rest and never sent to the client.
 
 ## Current code
-- Single Vite app at the repo root (`src/app`, `src/features/*`, `src/shared/*`) – placeholder pages only, no backend yet.
-- Moves to `apps/web` in task P1-01 (monorepo: `apps/web`, `apps/api`, `apps/worker`, `packages/shared-types`).
-- Commands today: `npm run dev`, `npm run build`, `npm run lint`.
+- npm workspaces monorepo (P1-01): `apps/web` (Vite app: `src/app`, `src/features/*`, `src/shared/*`) – placeholder pages only; `apps/api` and `apps/worker` are build-only placeholders (NestJS in P1-06, BullMQ in P2-08); `packages/shared-types` holds the shared API types.
+- Commands (run at the repo root, they delegate to `apps/web`): `npm run dev`, `npm run build`, `npm run lint`. Per workspace: `npm run build -w apps/api`, `-w apps/worker`, `-w packages/shared-types`.
 
 ## Rules (the founder's guardrails)
 - Stop for approval before each step; record approvals in `docs/delivery/decisions.md`.

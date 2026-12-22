@@ -101,7 +101,7 @@
 ### To do
 | ✓ | ID | Task | Pts | Ref |
 |---|---|---|---|---|
-| [ ] | P1-01 | Restructure to npm-workspaces monorepo: move app to `apps/web`; add `apps/api`, `apps/worker`, `packages/shared-types` | 3 | SMM-101, F1 |
+| [x] | P1-01 | Restructure to npm-workspaces monorepo: move app to `apps/web`; add `apps/api`, `apps/worker`, `packages/shared-types` | 3 | SMM-101, F1 |
 | [ ] | P1-02 | Install Tailwind + shadcn/ui; rebuild `AppShell` (responsive sidebar + top bar, workspace switcher slot) | 3 | Frontend Arch §2, §9 |
 | [ ] | P1-03 | Configure Redux store + RTK Query base API using the Axios client | 2 | D12 |
 | [ ] | P1-04 | Add MSW mock API so all pages work without a backend | 2 | — |
@@ -217,6 +217,7 @@ Format: `[DATE] [TASK_ID] [STATUS] [OWNER] [NOTES: summary + test result]`
 [2026-10-07] [PLAN] [DONE] [AI] [Plan v2.0: folders reorganized, Decisions Log + Implementation Phases created, checklist rewritten]
 [2026-12-22] [P0-11] [IN_PROGRESS] [USER+AI] [Git repo + GitHub remote by founder; .gitignore now covers .env* and .claude/settings.local.json; branch protection to confirm]
 [2026-12-22] [P0-10] [DONE] [AI] [CLAUDE.md added (repo + workspace root); docs/delivery/ set up for brd-to-app with the SMM stack; founder to review and commit]
+[2026-12-22] [P1-01] [DONE] [AI] [npm workspaces: apps/web (app moved unchanged), apps/api, apps/worker, packages/shared-types; build + lint + 4 package builds pass; browser check passed; review fixes done; no automated tests until P1-05]
 ```
 
 ---
