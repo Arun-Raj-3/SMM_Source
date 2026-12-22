@@ -15,14 +15,16 @@
 1. Read this file, the Decisions Log and the current phase in Implementation Phases before writing code.
 2. Work on the **first unchecked task of the current phase only**. Do not jump ahead to later phases.
 3. Before coding: state the plan and the files you will change. For any task marked 👤 (human), stop and ask the founder.
-4. After each task: run lint, typecheck and tests; commit with message `<TaskID>: <summary>`; tick the box; add a progress-log line (Section 9).
+4. After each task: run lint, typecheck and tests; tick the box; add a progress-log line (Section 9); give the founder the `git add …` / `git commit -m "<TaskID>: <summary>"` commands. **The founder commits** – never run `git commit` or `git push`.
+4a. **No installs and no database changes by the AI.** List `npm install …`, `npx shadcn add …` and `prisma migrate …` commands for the founder to run (`prisma generate` is fine).
 5. **Stop and hand back to the founder** at every phase exit gate, when a decision is not covered by the Decisions Log, or when a task needs credentials, payments or external approvals.
 6. If blocked for >30 minutes: apply the Blocker Protocol (Section 10) and move to the next independent task in the same phase.
 7. Never skip validation, RBAC, audit logging or secret handling on workflow-critical features.
 
 ### Human Operator Instructions
-- Prompt: *"Execute the next unchecked task in the current phase of `Plan/02_Execution/SMM_Autonomous_Development_Checklist.md`."*
-- Review every commit before merging to `main`. Sign off each phase gate yourself.
+- Preferred: *"Use the brd-to-app skill, Mode A, using the existing plan. Continue from the board."* – runs each task through the agents (build → test → review) with your approval at every step; progress is in `docs/delivery/`.
+- Without the skill: *"Execute the next unchecked task in the current phase of `Plan/02_Execution/SMM_Autonomous_Development_Checklist.md`."*
+- You run installs and migrations, review the changes and commit. Sign off each phase gate yourself.
 
 ### Legend
 - `[ ]` To do · `[x]` Done · `[~]` In progress · `[!]` Blocked
@@ -62,7 +64,7 @@
 - [ ] Loading / empty / error states handled (UI tasks).
 - [ ] Errors logged with `requestId`, `workspaceId`; Sentry captures failures.
 - [ ] Behavior verified manually (staging or local).
-- [ ] Committed as `<TaskID>: <summary>`; box ticked; progress log updated.
+- [ ] Commit commands given to the founder (`<TaskID>: <summary>`); box ticked; progress log updated.
 
 ---
 
@@ -79,8 +81,8 @@
 | [ ] | P0-07 👤 | Create accounts: Supabase, Redis, Vercel, Render/Railway, Sentry, PostHog, Razorpay (test) | 1 | D15–D22 |
 | [ ] | P0-08 👤 | Register product domain + short-link domain | 1 | D33 |
 | [ ] | P0-09 👤 | Draft Privacy Policy + Terms of Service (DPDP-aware) | 2 | D32 |
-| [ ] | P0-10 | Create `CLAUDE.md` at repo root (stack, conventions, DoD, error format) from Decisions Log | 1 | — |
-| [ ] | P0-11 👤 | `git init`, GitHub remote, protect `main`, `.gitignore` for env files | 1 | — |
+| [x] | P0-10 | Create `CLAUDE.md` at repo root (stack, conventions, DoD, error format) from Decisions Log | 1 | — |
+| [~] | P0-11 👤 | `git init`, GitHub remote, protect `main`, `.gitignore` for env files *(repo, remote and `.gitignore` done; branch protection to confirm)* | 1 | — |
 | [ ] | P0-12 👤 | Set monthly AI spend cap + alert | 1 | Solo Founder Plan §7 |
 
 ---
@@ -213,6 +215,8 @@ Format: `[DATE] [TASK_ID] [STATUS] [OWNER] [NOTES: summary + test result]`
 ```text
 [pre-2026-10-07] [P1-pre] [DONE] [AI] [Vite React scaffold, router, placeholder pages, API client, feature flags]
 [2026-10-07] [PLAN] [DONE] [AI] [Plan v2.0: folders reorganized, Decisions Log + Implementation Phases created, checklist rewritten]
+[2026-12-22] [P0-11] [IN_PROGRESS] [USER+AI] [Git repo + GitHub remote by founder; .gitignore now covers .env* and .claude/settings.local.json; branch protection to confirm]
+[2026-12-22] [P0-10] [DONE] [AI] [CLAUDE.md added (repo + workspace root); docs/delivery/ set up for brd-to-app with the SMM stack; founder to review and commit]
 ```
 
 ---
