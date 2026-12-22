@@ -81,7 +81,7 @@ Proposals for other tasks are in `plan-verification.md` §2.3; they are copied h
 - [x] Add Phase 1 rows (P1-01 … P1-06) to the board
 - [x] P1-01 – built · tested · reviewed · closed (22-Dec-2026)
 - [x] P1-03 – built · tested · reviewed · closed (22-Dec-2026)
-- [x] P1-05 – built (22-Dec-2026); waiting for the founder to push and the coordinator to check the green run
+- [x] P1-05 – built · tested (2 green GitHub runs) · reviewed · closed (22-Dec-2026)
 - [ ] P0-09 – drafts reviewed by the founder
 
 ## Progress log
@@ -91,3 +91,4 @@ Proposals for other tasks are in `plan-verification.md` §2.3; they are copied h
 | 22-Dec-2026 | Plan verified by brd-analyst (`plan-verification.md`); founder approved Q-01, P1-01 criteria and P0-09 drafting |
 | 22-Dec-2026 | P1-01 monorepo built, tested (commands + browser check), reviewed (3 should-fix fixed, re-review passed) and closed |
 | 22-Dec-2026 | Web test tools installed (Q-08); P1-03 store + RTK Query built, tested (32 tests + browser check), reviewed (2 should-fix + 2 nice-to-have fixed; TIMEOUT and REQUEST_CANCELLED added) and closed |
+| 22-Dec-2026 | P1-05 CI built, tested (regression in root build caught and fixed; GitHub runs #1 and #2 green), reviewed (non-web lint moved to P1-06; 2 nice-to-have fixed) and closed |

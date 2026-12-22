@@ -105,7 +105,7 @@
 | [ ] | P1-02 | Install Tailwind + shadcn/ui; rebuild `AppShell` (responsive sidebar + top bar, workspace switcher slot) | 3 | Frontend Arch §2, §9 |
 | [x] | P1-03 | Configure Redux store + RTK Query base API using the Axios client | 2 | D12 |
 | [ ] | P1-04 | Add MSW mock API so all pages work without a backend | 2 | — |
-| [ ] | P1-05 | GitHub Actions CI: lint, typecheck, test, build (web, api, worker) | 2 | F2 |
+| [x] | P1-05 | GitHub Actions CI: lint, typecheck, test, build (web, api, worker) *(lint for api/worker/shared-types moved to P1-06)* | 2 | F2 |
 | [ ] | P1-06 | NestJS API skeleton: config validation, `/healthz`, `/readyz`, global error filter, requestId logging | 3 | Backend Arch §3 |
 | [ ] | P1-07 | Prisma + Supabase Postgres schema v1 (Workspace, User, RoleMembership, SocialAccount, AuditEvent), migrations, seed | 3 | SMM-103, F3 |
 | [ ] | P1-08 | Supabase Auth in web (login, logout, protected routes) + NestJS JWT guard | 3 | D16, F4 |
@@ -219,6 +219,7 @@ Format: `[DATE] [TASK_ID] [STATUS] [OWNER] [NOTES: summary + test result]`
 [2026-12-22] [P0-10] [DONE] [AI] [CLAUDE.md added (repo + workspace root); docs/delivery/ set up for brd-to-app with the SMM stack; founder to review and commit]
 [2026-12-22] [P1-01] [DONE] [AI] [npm workspaces: apps/web (app moved unchanged), apps/api, apps/worker, packages/shared-types; build + lint + 4 package builds pass; browser check passed; review fixes done; no automated tests until P1-05]
 [2026-12-22] [P1-03] [DONE] [AI] [Redux store + typed hooks, RTK Query baseApi over the Axios client, error mapping (incl. NETWORK_ERROR, TIMEOUT, REQUEST_CANCELLED, HTTP_<status>); Vitest set up; 32 tests pass; browser check passed; review fixes done]
+[2026-12-22] [P1-05] [DONE] [AI] [GitHub Actions CI on Node 24: npm ci, lint (web), typecheck + test + build:all (4 packages); root scripts typecheck/test/build:all; runs #1 and #2 green; non-web lint moved to P1-06]
 ```
 
 ---

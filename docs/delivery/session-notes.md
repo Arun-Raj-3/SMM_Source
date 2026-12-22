@@ -2,6 +2,19 @@
 
 Newest first. Written at the end of every session so the next one can resume.
 
+## 22-Dec-2026 (late night) – coordinator / Mode A
+- **Done:** P1-03 committed (d12bddf). P1-05 CI built; testing caught a root-build regression (fixed); pushed as
+  c74218f (run #1 green); review: 1 should-fix (lint web-only → moved to P1-06 by the founder, coordinator corrected
+  its own test table), 2 nice-to-haves fixed; follow-up 6fbe586 (run #2 green, 33 s); re-review clean; closed.
+- **Decisions:** `decisions.md` rows "P1-05 acceptance criteria", "P1-05 test results and review", "P1-05 review
+  fixes", "Close P1-05".
+- **Pending:** founder commits the P1-05 closing records (docs only); open questions Q-02 … Q-07, Q-09 … Q-19;
+  `docs/legal/` review; LinkedIn Page.
+- **Resume here:** Phase 1 has P1-01, P1-03, P1-05 done. Next: P1-04 (MSW – approve criteria + `msw` install),
+  P1-02 (Q-12 + mock-up), P1-06 (Q-07; also non-web lint in CI).
+- **Left in a temporary state:** nothing running; Chrome test tab left on the GitHub Actions page. Every push to
+  `main` now runs CI – check github.com/Arun-Raj-3/SMM_Source/actions.
+
 ## 22-Dec-2026 (night) – coordinator / Mode A
 - **Done:** P1-01 committed and pushed (f1c63ff). Q-08 accepted; founder installed vitest, jsdom, @testing-library/
   {react,dom,jest-dom} in apps/web. P1-03 (Redux store, RTK Query baseApi over Axios, error mapping) built, tested
