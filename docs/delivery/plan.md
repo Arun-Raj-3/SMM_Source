@@ -59,8 +59,9 @@ Proposals for other tasks are in `plan-verification.md` §2.3; they are copied h
 - Before starting: the founder installs the web test tools (command given in chat; decision "Q-08 test tooling").
 
 ### P1-05 – CI pipeline (approved 22-Dec-2026)
-1. `.github/workflows/ci.yml` runs on every push to `main` and every pull request: clean install (`npm ci`), then lint,
-   type check, tests and build for all four packages.
+1. `.github/workflows/ci.yml` runs on every push to `main` and every pull request: clean install (`npm ci`), then lint
+   (web app), type check, tests and build for all four packages. *(Reworded 22-Dec-2026 after review: lint for api,
+   worker and shared-types moves to P1-06 – see `decisions.md` "P1-05 review fixes".)*
 2. Any failing step fails the run.
 3. Node 24 in CI (same as the founder's laptop). Root `npm run test` and `npm run typecheck` scripts exist, so the same
    checks run locally with one command each.
